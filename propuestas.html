@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Propuestas — Juntas Sindicales Patrióticas</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <button class="menu-toggle" onclick="document.getElementById('menu').classList.toggle('open'); document.getElementById('overlay').classList.toggle('open');">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="overlay" id="overlay" onclick="document.getElementById('menu').classList.remove('open'); this.classList.remove('open');"></div>
+  <nav class="menu-dropdown" id="menu">
+    <a href="index.html">¿QUIÉNES SOMOS?</a>
+    <a href="#" onclick="openRedes(); return false;">REDES SOCIALES</a>
+    <a href="propuestas.html" class="active">PROPUESTAS</a>
+    <a href="filmoteca.html">FILMOTECA</a>
+  </nav>
+
+  <div class="top">
+    <img src="escudo.png" alt="Escudo">
+    <h1>Juntas Sindicales Patrióticas</h1>
+  </div>
+
+  <div class="seccion">
+    <h2>Propuestas</h2>
+
+    <div class="propuesta">
+      <h3>Supresión de los partidos políticos</h3>
+      <p>Queremos suprimir los partidos políticos. Consideramos que los conceptos de izquierda y derecha fomentan la división y el enfrentamiento del pueblo, en lugar de unirlo en torno a los intereses comunes de la nación.</p>
+    </div>
+
+    <div class="propuesta">
+      <h3>Contra el capitalismo descontrolado</h3>
+      <p>Estamos en contra del capitalismo descontrolado, porque deshumaniza a las personas: reduce su valor al patrimonio que son capaces de acumular, en lugar de reconocerlas por lo que verdaderamente son.</p>
+    </div>
+
+    <div class="propuesta">
+      <h3>Sindicatos verticales</h3>
+      <p>Planteamos la implementación de sindicatos verticales, en los que trabajadores y empresarios formen parte de una misma estructura, con el objetivo de suprimir la lucha de clases y sustituirla por la colaboración entre ambas partes en favor del interés común.</p>
+    </div>
+
+    <div class="propuesta">
+      <h3>Nacionalización de la banca</h3>
+      <p>Proponemos la nacionalización de la banca, de manera que la nación no tenga que depender del capital especulativo exterior y pueda disponer de un sistema financiero al servicio de los intereses del pueblo.</p>
+    </div>
+
+    <div class="propuesta">
+      <h3>Control de fronteras</h3>
+      <p>No estamos en contra de la inmigración, estamos en contra del modelo migratorio actual. Defendemos un mayor control sobre la entrada de inmigrantes y la expulsión de aquellos que cometan delitos o vivan a costa del sistema sin aportar nada a la sociedad.</p>
+    </div>
+
+    <div class="propuesta">
+      <h3>Servicios públicos de calidad</h3>
+      <p>Queremos potenciar los servicios públicos hasta convertirlos en los mejores posibles, con una sanidad y una educación gratuitas y de máxima calidad, garantizadas para todos los ciudadanos.</p>
+    </div>
+
+    <div class="propuesta">
+      <h3>Vivienda digna para todos</h3>
+      <p>Queremos construir, dentro de lo posible, la mayor cantidad de vivienda y que el Estado regule su precio, para garantizar el acceso a una vivienda digna a todos los ciudadanos.</p>
+    </div>
+
+    <div class="propuesta">
+      <h3>Fomento de la natalidad</h3>
+      <p>Queremos impulsar leyes que fomenten la natalidad, para asegurar el relevo generacional y el futuro de la nación.</p>
+    </div>
+
+    <div class="propuesta">
+      <h3>Reforma del sistema de ayudas</h3>
+      <p>Queremos modificar el sistema de ayudas actual: en lugar de repartir dinero, proponemos reducir los impuestos a las personas y familias necesitadas (por ejemplo, familias numerosas o monoparentales, personas con discapacidad o trabajadores con rentas bajas), de forma que se incentive el trabajo y la autosuficiencia en vez de la dependencia de subsidios.</p>
+    </div>
+
+    <div class="propuesta">
+      <h3>Sobre el modelo de participación política</h3>
+      <p>En este punto no hay una postura única dentro de las Juntas Sindicales Patrióticas. La mayoría de los miembros propone una democracia orgánica basada en los ciclos naturales del hombre (familia, municipio y sindicato), mientras que otra parte de los miembros defiende una epistocracia, en la que el ejercicio del derecho de sufragio quedaría condicionado a superar una serie de pruebas que garanticen unos conocimientos mínimos, de forma similar a las antiguas democracias atenienses.</p>
+    </div>
+  </div>
+
+
+  <footer class="site-footer">
+    <p>Juntas Sindicales Patrióticas</p>
+  </footer>
+
+  <div class="redes-overlay" id="redesOverlay" onclick="closeRedes()"></div>
+  <div class="redes-card" id="redesCard">
+    <button class="redes-close" onclick="closeRedes()">&times;</button>
+    <h3>Síguenos</h3>
+    <a href="https://www.tiktok.com/@jspatrioticas?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener">TikTok</a>
+    <a href="https://www.instagram.com/j_s_patrioticas?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://discord.gg/VFUGJHkv" target="_blank" rel="noopener">Discord</a>
+  </div>
+
+  <script>
+    function openRedes() {
+      document.getElementById('menu').classList.remove('open');
+      document.getElementById('overlay').classList.remove('open');
+      document.getElementById('redesOverlay').classList.add('open');
+      document.getElementById('redesCard').classList.add('open');
+    }
+    function closeRedes() {
+      document.getElementById('redesOverlay').classList.remove('open');
+      document.getElementById('redesCard').classList.remove('open');
+    }
+  </script>
+</body>
+</html>

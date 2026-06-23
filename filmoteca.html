@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Filmoteca — Juntas Sindicales Patrióticas</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <button class="menu-toggle" onclick="document.getElementById('menu').classList.toggle('open'); document.getElementById('overlay').classList.toggle('open');">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="overlay" id="overlay" onclick="document.getElementById('menu').classList.remove('open'); this.classList.remove('open');"></div>
+  <nav class="menu-dropdown" id="menu">
+    <a href="index.html">¿QUIÉNES SOMOS?</a>
+    <a href="#" onclick="openRedes(); return false;">REDES SOCIALES</a>
+    <a href="propuestas.html">PROPUESTAS</a>
+    <a href="filmoteca.html" class="active">FILMOTECA</a>
+  </nav>
+
+  <div class="top">
+    <img src="escudo.png" alt="Escudo">
+    <h1>Juntas Sindicales Patrióticas</h1>
+  </div>
+
+  <div class="seccion">
+    <h2>Filmoteca</h2>
+  </div>
+
+  <div class="pelicula">
+    <h3>JOSÉ ANTONIO Primo de Rivera: REALIDAD Y MITO del fundador de la Falange</h3>
+    <iframe src="https://www.youtube.com/embed/dkIMlqVxs04" title="JOSÉ ANTONIO Primo de Rivera: REALIDAD Y MITO del fundador de la Falange" allowfullscreen></iframe>
+  </div>
+
+  <div class="pelicula">
+    <h3>La FALANGE ESPAÑOLA: origen e historia (Documental)</h3>
+    <iframe src="https://www.youtube.com/embed/Bl9VZbQGgfI" title="La FALANGE ESPAÑOLA: origen e historia (Documental)" allowfullscreen></iframe>
+  </div>
+
+  <div class="pelicula">
+    <h3>José Antonio Primo de Rivera: La Vida De Un Mártir</h3>
+    <iframe src="https://www.youtube.com/embed/zCVof98c--I" title="José Antonio Primo de Rivera: La Vida De Un Mártir" allowfullscreen></iframe>
+  </div>
+
+
+  <footer class="site-footer">
+    <p>Juntas Sindicales Patrióticas</p>
+  </footer>
+
+  <div class="redes-overlay" id="redesOverlay" onclick="closeRedes()"></div>
+  <div class="redes-card" id="redesCard">
+    <button class="redes-close" onclick="closeRedes()">&times;</button>
+    <h3>Síguenos</h3>
+    <a href="https://www.tiktok.com/@jspatrioticas?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener">TikTok</a>
+    <a href="https://www.instagram.com/j_s_patrioticas?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://discord.gg/VFUGJHkv" target="_blank" rel="noopener">Discord</a>
+  </div>
+
+  <script>
+    function openRedes() {
+      document.getElementById('menu').classList.remove('open');
+      document.getElementById('overlay').classList.remove('open');
+      document.getElementById('redesOverlay').classList.add('open');
+      document.getElementById('redesCard').classList.add('open');
+    }
+    function closeRedes() {
+      document.getElementById('redesOverlay').classList.remove('open');
+      document.getElementById('redesCard').classList.remove('open');
+    }
+  </script>
+</body>
+</html>

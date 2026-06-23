@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Juntas Sindicales Patrióticas</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <button class="menu-toggle" onclick="document.getElementById('menu').classList.toggle('open'); document.getElementById('overlay').classList.toggle('open');">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="overlay" id="overlay" onclick="document.getElementById('menu').classList.remove('open'); this.classList.remove('open');"></div>
+  <nav class="menu-dropdown" id="menu">
+    <a href="index.html" class="active">¿QUIÉNES SOMOS?</a>
+    <a href="#" onclick="openRedes(); return false;">REDES SOCIALES</a>
+    <a href="propuestas.html">PROPUESTAS</a>
+    <a href="filmoteca.html">FILMOTECA</a>
+  </nav>
+
+  <div class="top">
+    <img src="escudo.png" alt="Escudo">
+    <h1>Juntas Sindicales Patrióticas</h1>
+  </div>
+
+  <div class="seccion">
+    <h2>¿Quiénes somos?</h2>
+    <p>Somos un grupo revolucionario falangista que se rige por las ideas puramente joseantonianas, aunque también sumamos a nuestro pensamiento ideas nacional sindicalistas y otras. Nosotros no nos dejamos pervertir por ideologías e ideas que la gente asocia al falangismo pero que en realidad no tienen nada que ver con este.</p>
+  </div>
+
+  <div class="video-wrap">
+    <iframe src="https://www.tiktok.com/player/v1/7645236878727302422?music_info=0&description=0&native_context_menu=0&closed_caption=0&controls=0" width="325" height="578" allow="fullscreen" title="Juntas Sindicales Patrióticas"></iframe>
+  </div>
+
+
+  <footer class="site-footer">
+    <p>Juntas Sindicales Patrióticas</p>
+  </footer>
+
+  <div class="redes-overlay" id="redesOverlay" onclick="closeRedes()"></div>
+  <div class="redes-card" id="redesCard">
+    <button class="redes-close" onclick="closeRedes()">&times;</button>
+    <h3>Síguenos</h3>
+    <a href="https://www.tiktok.com/@jspatrioticas?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener">TikTok</a>
+    <a href="https://www.instagram.com/j_s_patrioticas?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://discord.gg/VFUGJHkv" target="_blank" rel="noopener">Discord</a>
+  </div>
+
+  <script>
+    function openRedes() {
+      document.getElementById('menu').classList.remove('open');
+      document.getElementById('overlay').classList.remove('open');
+      document.getElementById('redesOverlay').classList.add('open');
+      document.getElementById('redesCard').classList.add('open');
+    }
+    function closeRedes() {
+      document.getElementById('redesOverlay').classList.remove('open');
+      document.getElementById('redesCard').classList.remove('open');
+    }
+  </script>
+</body>
+</html>
